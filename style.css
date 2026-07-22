@@ -1,0 +1,147 @@
+/* Zeramento de margens, preenchimentos e definição de box-sizing global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Estilização do corpo principal centralizando o conteúdo na tela */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    overflow-x: hidden;
+    position: relative;
+    background-color: #0f172a;
+}
+
+/* Fundo fixo adaptável para efeitos visuais do clima */
+.bg-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    transition: background 1.2s ease-in-out;
+}
+
+/* Gradiente animado para tempo ensolarado */
+.bg-sunny {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+}
+
+/* Gradiente animado para tempo chuvoso */
+.bg-rainy {
+    background: linear-gradient(135deg, #1e293b 0%, #0284c7 100%);
+}
+
+/* Gradiente animado para tempo nublado */
+.bg-cloudy {
+    background: linear-gradient(135deg, #475569 0%, #94a3b8 100%);
+}
+
+/* Container de vidro fosco (Glassmorphism) */
+.container {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(16px);
+    border-radius: 24px;
+    padding: 32px;
+    width: 90%;
+    max-width: 720px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* Estilo do título principal */
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 6px;
+}
+
+/* Estilo do subtítulo */
+header p {
+    font-size: 0.95rem;
+    opacity: 0.85;
+    margin-bottom: 24px;
+}
+
+/* Layout flexível para os 3 selects de seleção */
+.search-section {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+/* Estilização moderna dos campos select */
+select {
+    flex: 1;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: none;
+    background: rgba(255, 255, 255, 0.92);
+    color: #1e293b;
+    font-weight: 600;
+    outline: none;
+    cursor: pointer;
+    min-width: 140px;
+}
+
+/* Estado desabilitado dos selects */
+select:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+/* Card flexível de exibição da temperatura e imagem */
+.weather-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+    background: rgba(0, 0, 0, 0.25);
+    padding: 24px;
+    border-radius: 18px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+/* Estilização do campo circular de imagem */
+.image-field img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid rgba(255, 255, 255, 0.6);
+}
+
+/* Display de texto grande da temperatura */
+.temperature-display {
+    font-size: 3.8rem;
+    font-weight: 800;
+    margin: 8px 0;
+}
+
+/* Símbolo da unidade de medida */
+.unit {
+    font-size: 1.8rem;
+}
+
+/* Container do gráfico de linha semanal */
+.chart-section {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 20px;
+    border-radius: 16px;
+}
+
+/* Título do gráfico */
+.chart-section h3 {
+    margin-bottom: 12px;
+    font-size: 1.05rem;
+}

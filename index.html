@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Previsão Meteorológica Profissional</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div id="bg-animation" class="bg-container"></div>
+
+    <main class="container">
+        <header>
+            <h1>Previsão Meteo</h1>
+            <p>Painel Meteorológico Fullstack</p>
+        </header>
+
+        <section class="search-section">
+            <select id="select-country">
+                <option value="">Selecione o País</option>
+            </select>
+
+            <select id="select-state" disabled>
+                <option value="">Selecione o Estado</option>
+            </select>
+
+            <select id="select-city" disabled>
+                <option value="">Selecione a Cidade</option>
+            </select>
+        </section>
+
+        <section class="weather-card">
+            <div class="image-field">
+                <img id="weather-icon" src="https://images.unsplash.com/photo-1592210454359-9043f067919b?w=400" alt="Imagem do Clima">
+            </div>
+
+            <div class="weather-info">
+                <h2 id="city-name">Selecione uma cidade</h2>
+                <div class="temperature-display">
+                    <span id="current-temp">--</span><span class="unit">°C</span>
+                </div>
+                <p id="weather-description">Aguardando seleção...</p>
+            </div>
+        </section>
+
+        <section class="chart-section">
+            <h3>Tendência Semanal (°C)</h3>
+            <canvas id="forecastChart"></canvas>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
